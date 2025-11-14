@@ -1,0 +1,28 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="20dp"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <EditText
+        android:id="@+id/edtTitle"
+        android:hint="@string/judul_catatan"/>
+
+    <EditText
+        android:id="@+id/edtContent"
+        android:hint="@string/isi_catatan"
+        android:minLines="3"/>
+
+    <RadioGroup
+        android:id="@+id/rgPriority"
+        android:orientation="horizontal">
+
+        <RadioButton android:id="@+id/rbPenting" android:text="@string/penting"/>
+        <RadioButton android:id="@+id/rbNormal" android:text="@string/normal"/>
+        <RadioButton android:id="@+id/rbRendah" android:text="@string/rendah"/>
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnSave"
+        android:text="@string/simpan"/>
+</LinearLayout>

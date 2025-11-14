@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="20dp"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView android:id="@+id/tvJudul"/>
+    <TextView android:id="@+id/tvIsi" android:layout_marginTop="8dp"/>
+    <TextView android:id="@+id/tvPrioritas" android:layout_marginTop="8dp"/>
+
+</LinearLayout>
